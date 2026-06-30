@@ -1,0 +1,21 @@
+Rank,Candidate ID,Name,Role,Score,Experience,Matched Skills,Reason
+1,CAND_0069774,Reyansh Sharma,Java Developer,58,9.1,Java,Matched 1 skills | 9.1 years experience
+2,CAND_0084094,Yash Nair,Java Developer,58,8.0,,Matched 0 skills | 8.0 years experience
+3,CAND_0096363,Siya Iyer,Cloud Engineer,58,8.5,Java,Matched 1 skills | 8.5 years experience
+4,CAND_0002028,Rajesh Shah,Senior Data Engineer,57,6.7,Java,Matched 1 skills | 6.7 years experience
+5,CAND_0002246,Pranav Vora,Full Stack Developer,57,8.2,Java,Matched 1 skills | 8.2 years experience
+6,CAND_0016699,Sunil Gupta,Frontend Engineer,57,9.0,Python,Matched 1 skills | 9.0 years experience
+7,CAND_0003082,Pooja Agarwal,Data Engineer,56,7.5,"Java, Python",Matched 2 skills | 7.5 years experience
+8,CAND_0001621,Anika Krishnan,QA Engineer,55,9.4,Java,Matched 1 skills | 9.4 years experience
+9,CAND_0030906,Nikhil Ghosh,Cloud Engineer,55,10.0,Java,Matched 1 skills | 10.0 years experience
+10,CAND_0031182,Ishaan Rao,DevOps Engineer,55,9.9,Java,Matched 1 skills | 9.9 years experience
+11,CAND_0031829,Aryan Kapoor,Senior Software Engineer,55,6.5,Java,Matched 1 skills | 6.5 years experience
+12,CAND_0063421,Kiara Shetty,.NET Developer,55,8.9,Java,Matched 1 skills | 8.9 years experience
+13,CAND_0084433,Atharv Mehta,Java Developer,55,8.9,Java,Matched 1 skills | 8.9 years experience
+14,CAND_0085369,Sneha Saxena,Mobile Developer,55,9.2,Python,Matched 1 skills | 9.2 years experience
+15,CAND_0090201,Rohan Chopra,Data Analyst,55,8.0,Java,Matched 1 skills | 8.0 years experience
+16,CAND_0091891,Nisha Goyal,QA Engineer,55,9.4,"Java, Python",Matched 2 skills | 9.4 years experience
+17,CAND_0098956,Kiara Saxena,Full Stack Developer,55,8.8,,Matched 0 skills | 8.8 years experience
+18,CAND_0005754,Kiara Khanna,QA Engineer,54,9.4,Java,Matched 1 skills | 9.4 years experience
+19,CAND_0015668,Meera Agarwal,Software Engineer,54,6.6,Python,Matched 1 skills | 6.6 years experience
+20,CAND_0026301,Mira Naidu,DevOps Engineer,54,10.0,Java,Matched 1 skills | 10.0 years experience

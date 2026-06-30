@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TalentMatch AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 TalentMatch AI</h1>
+
+    <p class="subtitle">
+
+        AI Powered Candidate Ranking System
+
+    </p>
+
+    <textarea
+        id="jd"
+        placeholder="Paste the Job Description Here..."
+    ></textarea>
+
+    <div class="button-container">
+
+        <button onclick="rankCandidates()">
+            🚀 Rank Candidates
+        </button>
+
+        <button onclick="downloadCSV()">
+            📥 Download CSV
+        </button>
+
+    </div>
+
+    <div id="results"></div>
+
+</div>
+
+<script>
+
+async function rankCandidates(){
+
+    const jd = document.getElementById("jd").value;
+
+    const results = document.getElementById("results");
+
+    if(jd.trim() === ""){
+
+        alert("Please enter a Job Description.");
+
+        return;
+
+    }
+
+    results.innerHTML="<h2>⏳ Ranking Candidates...</h2>";
+
+    const response = await fetch("/rank",{
+
+        method:"POST",
+
+        headers:{
+
+            "Content-Type":"application/json"
+
+        },
+
+        body:JSON.stringify({
+
+            job_description:jd
+
+        })
+
+    });
+
+    const data = await response.json();
+
+    let html="";
+
+    data.forEach((candidate,index)=>{
+
+        html += `
+
+        <div class="card">
+
+            <div class="rank">
+
+                🏆 Rank #${index+1}
+
+            </div>
+
+            <h2>${candidate.name}</h2>
+
+            <p><strong>Current Role:</strong> ${candidate.role}</p>
+
+            <p><strong>Experience:</strong> ${candidate.experience} Years</p>
+
+            <p>
+
+                <strong>AI Score:</strong>
+
+                <span class="score">
+
+                    ${candidate.score}/100
+
+                </span>
+
+            </p>
+
+            <p><strong>Matched Skills</strong></p>
+
+            <ul>
+
+                ${candidate.matched_skills.map(skill=>`<li>${skill}</li>`).join("")}
+
+            </ul>
+
+            <p>
+
+                <strong>Reason:</strong>
+
+                ${candidate.reason}
+
+            </p>
+
+        </div>
+
+        `;
+
+    });
+
+    results.innerHTML = html;
+
+}
+
+function downloadCSV(){
+
+    window.location.href="/download";
+
+}
+
+</script>
+
+</body>
+
+</html>
